@@ -1,3 +1,7 @@
+---
+title: "Linux Syscalls and Agent Primitives"
+---
+
 # Linux syscalls and Agent primitives
 
 Agent infrastructure won’t be one platform. It will be many small primitives that compose. And Linux provides a lens into how agent primitives will be defined \-- and how huge enterprise infrastructure markets will be redefined.  
